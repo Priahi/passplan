@@ -1,0 +1,27 @@
+id: example-sar
+name: Example SAR
+operator: example
+sensor: sar
+licence: Synthetic example. Not a real satellite and not a real data licence.
+licence_url: https://parsariahi.com
+source_url: https://parsariahi.com
+source_note: >
+  Synthetic steered SAR. The incidence window and 5 km scene follow the shape
+  of a published spotlight mode, on an orbit built for this example.
+revisit_note: Not a real repeat cycle.
+modality_note: Synthetic steered SAR spotlight.
+name_prefixes: []
+access:
+  model: steered
+  scene_km: 5
+  incidence_min_deg: 10
+  incidence_max_deg: 50
+  incidence_prefer_min_deg: 20
+  incidence_prefer_max_deg: 40
+  max_squint_deg: 45
+satellites:
+  - name: EXAMPLE-SAR
+    norad_id: 99002
+    cospar_id: "2026-001B"
+    status: catalogued
+    note: Synthetic. Not a catalogued spacecraft.

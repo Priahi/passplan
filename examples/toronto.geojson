@@ -1,0 +1,18 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "downtown Toronto"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [-79.4, 43.64],
+        [-79.37, 43.64],
+        [-79.37, 43.66],
+        [-79.4, 43.66],
+        [-79.4, 43.64]
+      ]
+    ]
+  }
+}

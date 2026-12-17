@@ -1,0 +1,24 @@
+id: skysat
+name: SkySat
+operator: Commercial operator
+sensor: optical
+licence: Commercial optical imagery. This catalogue stores public specifications only.
+licence_url: https://earth.esa.int/eogateway/missions/skysat
+source_url: https://earth.esa.int/eogateway/missions/skysat
+source_note: >
+  Nadir swath is 8 km for SkySat-1 and 2, 5.9 km for SkySat-3 to 15, and
+  5.5 km for SkySat-16 to 21 (ESA mission page). The footprint uses 5.5 km.
+  The 45 degree off-nadir cap is the view angle above which the published
+  product specification says publication is not guaranteed. Ortho accuracy is not
+  guaranteed above 30 degrees, and publication is not guaranteed below about
+  20 degrees solar elevation. Those are product rules, not a hard stop here;
+  the Sun term still prefers a higher Sun.
+revisit_note: About 4–5 days per satellite at the 500 km reference altitude. The constellation is faster.
+modality_note: Optical frame camera, panchromatic and blue, green, red, near-infrared. Steered.
+name_prefixes:
+  - SKYSAT
+access:
+  model: steered
+  scene_km: 5.5
+  max_off_nadir_deg: 45
+satellites: []

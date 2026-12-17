@@ -1,0 +1,22 @@
+id: umbra
+name: Umbra
+operator: Umbra
+sensor: sar
+licence: Commercial SAR imagery. This catalogue stores public specifications only.
+licence_url: https://docs.canopy.umbra.space/docs/spotlight-tasking
+source_url: https://docs.canopy.umbra.space/docs/spotlight-tasking
+source_note: >
+  Default spotlight footprint is 5 by 5 km. Access uses the published
+  suggested grazing angles 37–80 degrees for a 5 km scene at 1 m resolution
+  with 2 looks. Incidence is 90 degrees minus grazing, so 10–53 degrees.
+  The feasibility example allows any target azimuth, so no squint cap is applied.
+revisit_note: Constellation revisit depends on how many satellites are on orbit.
+modality_note: SAR spotlight, steered.
+name_prefixes:
+  - UMBRA-
+access:
+  model: steered
+  scene_km: 5
+  incidence_min_deg: 10
+  incidence_max_deg: 53
+satellites: []

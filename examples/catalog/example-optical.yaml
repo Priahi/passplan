@@ -1,0 +1,21 @@
+id: example-optical
+name: Example optical
+operator: example
+sensor: optical
+licence: Synthetic example. Not a real satellite and not a real data licence.
+licence_url: https://parsariahi.com
+source_url: https://parsariahi.com
+source_note: Synthetic nadir-swath satellite used by the offline example. The 290 km swath matches the Sentinel-2 figure so the demo is easy to compare, but the orbit is made up.
+revisit_note: Not a real repeat cycle.
+modality_note: Synthetic optical pushbroom.
+name_prefixes: []
+access:
+  model: nadir_swath
+  swath_km: 290
+  reference_altitude_km: 631
+satellites:
+  - name: EXAMPLE-OPTICAL
+    norad_id: 99001
+    cospar_id: "2026-001A"
+    status: catalogued
+    note: Synthetic. Not a catalogued spacecraft.

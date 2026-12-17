@@ -1,0 +1,41 @@
+id: sentinel-1
+name: Sentinel-1
+operator: ESA
+sensor: sar
+licence: Copernicus Sentinel data is free and open.
+licence_url: https://sentinels.copernicus.eu/
+source_url: https://sentiwiki.copernicus.eu/web/s1-mission
+source_note: >
+  Mean altitude 693 km, inclination 98.18 degrees and a 12-day repeat cycle
+  are from the Sentinel-1 mission table. Interferometric Wide swath access
+  uses the published 250 km swath, incidence 29.1–46.0 degrees, right-looking
+  geometry and ±0.6 degree azimuth steering.
+revisit_note: 12-day repeat cycle per satellite. Two satellites shorten the revisit.
+modality_note: >
+  C-band SAR. The access model is Interferometric Wide, the main land mode.
+  Stripmap, Extra Wide and Wave are not modelled.
+name_prefixes: []
+access:
+  model: side_looking
+  look_side: right
+  swath_km: 250
+  incidence_min_deg: 29.1
+  incidence_max_deg: 46.0
+  max_squint_deg: 0.6
+  reference_altitude_km: 693
+satellites:
+  - name: SENTINEL-1A
+    norad_id: 39634
+    cospar_id: "2014-016A"
+    status: catalogued
+    note: Publicly catalogued. Confirm payload status before treating a pass as collectable.
+  - name: SENTINEL-1C
+    norad_id: 62261
+    cospar_id: "2024-235A"
+    status: catalogued
+    note: ""
+  - name: SENTINEL-1D
+    norad_id: 66315
+    cospar_id: "2025-251A"
+    status: catalogued
+    note: ""

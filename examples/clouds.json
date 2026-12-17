@@ -1,0 +1,13 @@
+{
+  "attribution": "Synthetic cloud series for the offline example.",
+  "samples": [
+    {
+      "time": "2026-06-01T00:00:00Z",
+      "cloud_cover_percent": 20
+    },
+    {
+      "time": "2026-06-01T06:00:00Z",
+      "cloud_cover_percent": 40
+    }
+  ]
+}

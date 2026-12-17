@@ -1,0 +1,23 @@
+id: example-rf
+name: Example RF
+operator: example
+sensor: rf
+licence: Synthetic example. Not a real satellite and not a real data licence.
+licence_url: https://parsariahi.com
+source_url: https://parsariahi.com
+source_note: >
+  Synthetic line-of-sight pass. No antenna pattern is modelled. The example
+  uses a 10 degree elevation mask so a grazing second pass is left out of the
+  demo table.
+revisit_note: Not a real repeat cycle.
+modality_note: Synthetic radio-frequency line of sight.
+name_prefixes: []
+access:
+  model: above_horizon
+  min_elevation_deg: 10
+satellites:
+  - name: EXAMPLE-RF
+    norad_id: 99003
+    cospar_id: "2026-001C"
+    status: catalogued
+    note: Synthetic. Not a catalogued spacecraft.

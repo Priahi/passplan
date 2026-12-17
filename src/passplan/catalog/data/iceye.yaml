@@ -1,0 +1,25 @@
+id: iceye
+name: ICEYE
+operator: ICEYE
+sensor: sar
+licence: Commercial SAR imagery. This catalogue stores public specifications only.
+licence_url: https://sar.iceye.com/6.0.8/productspecification/imagingmodes/
+source_url: https://sar.iceye.com/6.0.8/productspecification/imagingmodes/
+source_note: >
+  Spot mode access uses the published time-dominant incidence range 5–45
+  degrees and squint ±45 degrees. Scoring prefers the performant incidence
+  range 20–40 degrees. The scene footprint is the published 5 km Spot scene.
+  Strip and Scan modes use different swaths and are not selected by default.
+revisit_note: Constellation revisit depends on how many satellites are on orbit.
+modality_note: X-band SAR, steered spotlight.
+name_prefixes:
+  - ICEYE
+access:
+  model: steered
+  scene_km: 5
+  incidence_min_deg: 5
+  incidence_max_deg: 45
+  incidence_prefer_min_deg: 20
+  incidence_prefer_max_deg: 40
+  max_squint_deg: 45
+satellites: []

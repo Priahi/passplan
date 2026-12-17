@@ -1,0 +1,38 @@
+id: sentinel-2
+name: Sentinel-2
+operator: ESA
+sensor: optical
+licence: Copernicus Sentinel data is free and open.
+licence_url: https://sentinels.copernicus.eu/
+source_url: https://sentiwiki.copernicus.eu/web/s2-mission
+source_note: >
+  Sun-synchronous orbit at 786 km mean altitude and 98.62 degrees inclination,
+  10-day repeat, 10:30 descending-node local time, and a 290 km MSI swath are
+  from the Sentinel-2 mission description.
+revisit_note: >
+  10-day cycle per satellite. Five days at the equator with two satellites
+  phased 180 degrees.
+modality_note: Optical Multi-Spectral Instrument, 13 bands, nadir-centred pushbroom.
+name_prefixes: []
+access:
+  model: nadir_swath
+  swath_km: 290
+  reference_altitude_km: 786
+satellites:
+  - name: SENTINEL-2A
+    norad_id: 40697
+    cospar_id: "2015-028A"
+    status: catalogued
+    note: >
+      Sentinel-2C took the nominal pair role on 2025-01-21. Sentinel-2A
+      continued in an extension campaign after that.
+  - name: SENTINEL-2B
+    norad_id: 42063
+    cospar_id: "2017-013A"
+    status: catalogued
+    note: ""
+  - name: SENTINEL-2C
+    norad_id: 60989
+    cospar_id: "2024-157A"
+    status: catalogued
+    note: ""

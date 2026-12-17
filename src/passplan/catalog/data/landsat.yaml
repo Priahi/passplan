@@ -1,0 +1,30 @@
+id: landsat
+name: Landsat 8 and 9
+operator: NASA and USGS
+sensor: optical
+licence: Landsat data are in the public domain.
+licence_url: https://www.usgs.gov/landsat-missions/landsat-8
+source_url: https://www.usgs.gov/faqs/what-are-acquisition-schedules-landsat-satellites
+source_note: >
+  Altitude 705 km, 185 km swath, 16-day repeat and an equator crossing near
+  10:12 local time, with an 8-day offset between Landsat 8 and Landsat 9, are
+  from the USGS acquisition-schedule FAQ. Inclination 98.2 degrees is from
+  the USGS Landsat 8 mission page.
+revisit_note: 16-day repeat per satellite. The two-satellite offset is 8 days.
+modality_note: Operational Land Imager and Thermal Infrared Sensor, nadir-centred pushbroom.
+name_prefixes: []
+access:
+  model: nadir_swath
+  swath_km: 185
+  reference_altitude_km: 705
+satellites:
+  - name: LANDSAT 8
+    norad_id: 39084
+    cospar_id: "2013-008A"
+    status: catalogued
+    note: ""
+  - name: LANDSAT 9
+    norad_id: 49260
+    cospar_id: "2021-088A"
+    status: catalogued
+    note: ""

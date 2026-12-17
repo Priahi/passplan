@@ -1,0 +1,16 @@
+include README.md
+include LICENSE
+include CHANGELOG.md
+include SECURITY.md
+include pyproject.toml
+recursive-include src/passplan *.py
+recursive-include src/passplan *.yaml
+include src/passplan/py.typed
+recursive-include tests *.py
+recursive-include tests/fixtures *
+recursive-include examples *
+global-exclude __pycache__
+global-exclude *.py[cod]
+prune dist
+prune build
+prune .git

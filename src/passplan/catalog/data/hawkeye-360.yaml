@@ -1,0 +1,22 @@
+id: hawkeye-360
+name: HawkEye 360
+operator: HawkEye 360
+sensor: rf
+licence: Commercial RF products. This catalogue stores no signal data.
+licence_url: https://www.he360.com/
+source_url: https://www.he360.com/
+source_note: >
+  HawkEye 360 describes a commercial low-Earth-orbit constellation that
+  detects and geolocates radio-frequency signals. Public catalogue names
+  begin with HAWK-. passplan treats a pass as geometric line of sight above
+  the horizon. It does not model an antenna pattern, an emitter, or a
+  collection priority. The prefix is HAWK- so it does not match SEAHAWK,
+  which is a different mission.
+revisit_note: Revisit depends on how many clusters are on orbit.
+modality_note: Radio-frequency sensing. Line-of-sight geometry only.
+name_prefixes:
+  - HAWK-
+access:
+  model: above_horizon
+  min_elevation_deg: 0
+satellites: []
